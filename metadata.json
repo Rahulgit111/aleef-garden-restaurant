@@ -1,0 +1,6 @@
+{
+  "name": "ALEEF GARDEN RESTAURANT - Premium Garden Dining & Celebrations",
+  "description": "Official website of Aleef Garden Restaurant in Panruti, Tamil Nadu. Featuring rooftop garden dining, authentic biryani, Arabian grill, WhatsApp food ordering, and celebration booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
